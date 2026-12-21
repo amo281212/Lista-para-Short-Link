@@ -1,0 +1,177 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="TVN.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/TVN.png",TVN
+http://38.7.197.119:4000/play/a01n
+#EXTINF:-1 tvg-id="Mega.cl" tvg-logo="https://cdn.m3u.cl/logo/455_Mega.png",Mega
+https://unlimited2-cl-isp.dps.live/mega/mega.smil/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-id="Chilevision.cl" tvg-logo="https://cdn.m3u.cl/logo/1569_CHV.png",Chilevisión
+https://redirector.rudo.video/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd/chv/chv.smil/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-id="Canal13.cl" tvg-logo="https://cdn.m3u.cl/logo/1733_Canal_13.png",Canal 13
+http://209.14.98.47:8000/play/a0ve/index.m3u8?hls
+#EXTINF:-1 tvg-id="AMC.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/AMC.png",AMC
+http://190.108.80.138:8000/play/a07r/index.m3u8
+#EXTINF:-1 tvg-id="Cinecanal.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/CINECANAL.png",Cinecanal
+http://190.7.19.197:9000/play/a05y/index.m3u8
+#EXTINF:-1 tvg-id="Cinemax.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/CINEMAX.png",Cinemax
+http://190.7.19.197:9000/play/a009/index.m3u8
+#EXTINF:-1 tvg-id="Golden.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/GOLDEN.png",Golden
+http://190.108.80.138:8000/play/a0g9/index.m3u8
+#EXTINF:-1 tvg-id="GoldenEdge.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/GOLDEN%20EDGE.png",Golden Edge
+http://solutionspremium.net:80/channel/user2620/37428848293/1251.ts
+#EXTINF:-1 tvg-id="HBO.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/HBO.png",HBO
+http://38.225.117.1:9005/play/a00j/index.m3u8
+#EXTINF:-1 tvg-id="HBO2.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/HBO%202.png",HBO 2
+http://45.228.234.30:16000/play/a009/index.m3u8
+#EXTINF:-1 tvg-id="HBOFamily.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/HBO%20FAMILY.png",HBO Family
+http://181.119.177.253:8000/play/a010/index.m3u8
+#EXTINF:-1 tvg-id="HBOPop.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/HBO%20POP.png",HBO Pop
+http://191.97.14.162:8000/play/a017/index.m3u8
+#EXTINF:-1 tvg-id="HBOXtreme.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/HBO%20XTREME.png",HBO Xtreme
+http://181.119.177.253:8000/play/a011/index.m3u8
+#EXTINF:-1 tvg-id="HBO.Plus.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/HBO%2B.png",HBO+
+http://45.5.116.228:8000/play/a0l4
+#EXTINF:-1 tvg-id="StudioUniversal.ar" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/STUDIO%20UNIVERSAL.png",Studio Universal
+http://190.123.76.22:8002/play/a017/index.m3u8
+#EXTINF:-1 tvg-id="SONYMOVIES.uy" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/SONY%20MOVIES.png",Sony Movies
+http://181.115.239.66:8000/play/a00x/index.m3u8
+#EXTINF:-1 tvg-id="Sony.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/SONY.png",Sony Channel
+http://190.121.140.222:8081/SONY/index.m3u8
+#EXTINF:-1 tvg-id="UniversalCinema.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/UNIVERSAL%20CINEMA.png",Universal Cinema
+http://45.190.187.183:8080/play/a1dx
+#EXTINF:-1 tvg-id="Space.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/SPACE.png",Space
+http://190.7.19.206:8098/play/a0mr/index.m3u8
+#EXTINF:-1 tvg-id="ENTChannel.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/ENT%20Channel.png",ENT Channel
+https://cdn.40mediagroup.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-id="ENTComedy.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/ENT%20COMEDY.png",ENT Comedy
+https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Dance/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-id="ENTMovies.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/ENT%20MOVIES.png",ENT Movies
+https://cdn.40mediagroup.com/live/c7eds/ENT_Movies/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-id="ENTDrama.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/ENT%20DRAMA.png",ENT Drama
+https://cdn.40mediagroup.com/live/c7eds/ENT_Drama/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-id="ENTExtreme.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/ENT%20EXTREME.png",ENT Extreme
+https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Concerts/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-id="TNT.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/TNT.png",TNT
+http://190.7.19.197:9000/play/a060/index.m3u8
+#EXTINF:-1 tvg-id="FX.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/FX.png",FX
+http://38.199.5.160:8000/play/a07y/index.m3u8
+#EXTINF:-1 tvg-id="WarnerChannel.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/WARNER.png",Warner Channel
+http://190.7.19.197:9000/play/a01h/index.m3u8
+#EXTINF:-1 tvg-id="StarChannel.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/STAR%20CHANNEL.png",STAR Channel
+http://190.7.19.197:9000/play/a00b/index.m3u8
+#EXTINF:-1 tvg-id="UniversalTV.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/UNIVERSAL.png",Universal TV
+http://181.224.255.210:8001/play/a0lp/index.m3u8
+#EXTINF:-1 tvg-id="AXN.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/AXN.png",AXN
+http://190.7.19.197:9000/play/a00b/index.m3u8
+#EXTINF:-1 tvg-id="AE.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/A%26E.png",A&E
+http://45.188.229.33:8000/play/a1al/index.m3u8?hls
+#EXTINF:-1 tvg-id="UniversalCrime.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/UNIVERSAL%20CRIME.png",Universal Crime
+http://45.5.117.99:8000/play/a0i4/index.m3u8
+#EXTINF:-1 tvg-id="TNTSeries.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/TNT%20SERIES.png",TNT Series
+http://181.209.38.115:8000/play/a034/index.m3u8
+#EXTINF:-1 tvg-id="USANetwork.bo" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/USA.png",USA Network
+http://190.7.19.197:9000/play/a04a/index.m3u8
+#EXTINF:-1 tvg-id="DramasCoreanos.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/DRAMAS%20COREANOS.png",Dramas Coreanos
+https://jmp2.uk/plu-6185a9a88b2ce30007de5128.m3u8
+#EXTINF:-1 tvg-id="DramasCoreanosTeen.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/DRAMAS%20COREANOS%20TEEN.png",Dramas Coreanos Teen
+https://jmp2.uk/plu-6661d5424b10960008599fa3.m3u8
+#EXTINF:-1 tvg-id="DIRECTVSports.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/DSPORTS.png",DSports
+http://200.50.155.180:8010/play/a0h0b/index.m3u8
+#EXTINF:-1 tvg-id="ESPN.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/ESPN.png",ESPN
+http://190.93.224.42/ESPN/index.m3u8
+#EXTINF:-1 tvg-id="ESPN2.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/ESPN2.png",ESPN 2
+http://45.188.229.33:8000/play/a1ab/index.m3u8?hls
+#EXTINF:-1 tvg-id="ESPN3.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/ESPN3.png",ESPN 3
+http://190.93.224.42/ESPN-3/index.m3u8
+#EXTINF:-1 tvg-id="ESPN4.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/ESPN4.png",ESPN 4
+http://190.93.224.42/ESPN-4/index.m3u8
+#EXTINF:-1 tvg-id="ESPN5.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/ESPN5.png",ESPN 5
+http://181.176.155.7:8090/play/a1e8/index.m3u8
+#EXTINF:-1 tvg-id="ESPN6.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/ESPN6.png",ESPN 6
+http://181.224.255.210:8001/play/a0eq/index.m3u8
+#EXTINF:-1 tvg-id="ESPN7.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/ESPN7.png",ESPN 7
+http://181.78.12.119:16123/play/ch20/index.m3u8
+#EXTINF:-1 tvg-id="ESPNPremium.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/ESPN%20PREMIUM.png",ESPN Premium
+http://181.225.96.99:8000/play/a06q/index.m3u8?fbclid=IwdGRzaAVRskhjbGNrBVGyP2V4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfbpByfyuOd3vBdTmrZluCGMzajW8SQvwNDt7Ume7svP26r32CWACR2Wkx2HQ_aem_pJX8ZCA5OqRR45ch-lQgDg&sfnsn=scwspmo
+#EXTINF:-1 tvg-id="TNTSportsPremium.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/TNT%20SPORTS%20PREMIUM.png",TNT Sports Premium
+http://209.14.98.47:8000/play/a0x5/index.m3u8?hls
+#EXTINF:-1 tvg-id="TNTSportsPremium.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/TNT%20SPORTS%20PREMIUM.png",TNT Sports Premium (2)
+http://38.210.3.64:8090/play/a0kl/index.m3u8
+#EXTINF:-1 tvg-id="TNTSportsPremium.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/TNT%20SPORTS%20PREMIUM.png",TNT Sports Premium (3)
+http://pirostv.lat:8080/live/Nestrive/Polopolo321$/450904.ts
+#EXTINF:-1 tvg-id="TNTSportsPremium.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/TNT%20SPORTS%20PREMIUM.png",TNT Sports Premium (4)
+http://solutionspremium.net:80/channel/user2620/37428848293/93010.ts
+#EXTINF:-1 tvg-id="TNTSportsPremium.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/TNT%20SPORTS%20PREMIUM.png",TNT Sports Premium (5)
+https://alltvmx.com/live/walther_rod/Rodriguez2024W/592031.ts
+#EXTINF:-1 tvg-id="TNTSports.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/TNT%20SPORTS.png",TNT Sports
+http://solutionspremium.net:80/channel/user2620/37428848293/336145.ts
+#EXTINF:-1 tvg-id="TyCSports.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/TYC%20SPORTS.png",TyC Sports
+http://liketv.xyz:80/alerua5897/24681012/156.m3u8
+#EXTINF:-1 tvg-id="ComedyCentral.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/COMEDY%20CENTRAL.png",Comedy Central
+http://200.59.191.177:8000/play/a0pn/index.m3u8
+#EXTINF:-1 tvg-id="E_Entertainment.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/E%20ENTERTAINMENT.png",E! Entertainment
+http://solutionspremium.net:80/channel/user2620/37428848293/1008.ts
+#EXTINF:-1 tvg-id="DiscoveryHomeAndHealth.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/HOME%20AND%20HEALTH.png",Discovery Home & Health
+http://138.59.227.20:8000/play/a08f/index.m3u8?hls
+#EXTINF:-1 tvg-id="HGTV.ar" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/HGTV.png",HGTV
+http://181.209.38.115:8000/play/a03g/index.m3u8
+#EXTINF:-1 tvg-id="ElGourmet.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/EL%20GOURMET.png",El Gourmet
+http://190.108.80.138:8000/play/a07q/index.m3u8
+#EXTINF:-1 tvg-id="FOODNETWORK.uy" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/FOOD%20NETWORK.png",Food Network
+http://190.108.80.138:8000/play/a0jd/index.m3u8
+#EXTINF:-1 tvg-id="History.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/HISTORY.png",History
+http://190.123.76.22:8002/play/a02g/index.m3u8
+#EXTINF:-1 tvg-id="History2.cl1" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/HISTORY%202.png",History 2
+http://solutionspremium.net:80/channel/user2620/37428848293/97416.ts
+#EXTINF:-1 tvg-id="InvestigationDiscovery.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/ID.png",ID
+http://190.108.80.138:8000/play/a084/index.m3u8
+#EXTINF:-1 tvg-id="NationalGeographic.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/NATGEO.png",Nat Geo
+http://181.115.239.66:8000/play/a00t/index.m3u8
+#EXTINF:-1 tvg-id="AnimalPlanet.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/ANIMAL%20PLANET.png",Animal Planet
+http://solutionspremium.net:80/channel/user2620/37428848293/969.ts
+#EXTINF:-1 tvg-id="Discovery.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/DISCOVERY%20CHANNEL.png",Discovery
+http://45.188.229.33:8000/play/a1ds/index.m3u8?hls
+#EXTINF:-1 tvg-id="DiscoveryScience.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/DISCOVERY%20SCIENCE.png",Discovery Science
+http://181.209.80.115:8000/play/discovery_science
+#EXTINF:-1 tvg-id="DiscoveryTheater.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/DISCOVERY%20THEATER.png",Discovery Theater
+http://138.59.227.20:8000/play/a074/index.m3u8?hls
+#EXTINF:-1 tvg-id="DiscoveryTurbo.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/DISCOVERY%20TURBO.png",Discovery Turbo
+http://iptv.wtf:80/live/gxdcxnbf/1eZr21rf1D/268.ts
+#EXTINF:-1 tvg-id="DiscoveryWorld.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/DISCOVERY%20WORLD.png",Discovery World
+http://138.59.227.20:8000/play/a076/index.m3u8?hls
+#EXTINF:-1 tvg-id="CartoonNetwork.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/CARTOON%20NETWORK.png",Cartoon Network
+http://190.61.42.218:9000/play/a08b/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryKids.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/DISCOVERY%20KIDS.png",Discovery Kids
+http://190.108.80.138:8000/play/a0jb/index.m3u8
+#EXTINF:-1 tvg-id="DisneyChannel.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/DISNEY%20CHANNEL.png",Disney Channel
+http://190.108.80.138:8000/play/a073/index.m3u8
+#EXTINF:-1 tvg-id="DisneyJunior.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/DISNEY%20JR.png",Disney Jr.
+http://tvchile.org:2082/aWw1L2RSTHBVcUozOVg2L0hyTTZyTEl3V2FqaUg1dms3T2x1cXpOeGNqdz0
+#EXTINF:-1 tvg-id="NickJr.bo" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/NICK%20JR.png",Nick Jr.
+http://stream8k.store:80/live/6C3K49BY62T726F/tcZCTRa2ES/30618.ts
+#EXTINF:-1 tvg-id="Nick.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/NICKELODEON.png",Nickelodeon
+http://190.108.80.138:8000/play/a08l/index.m3u8
+#EXTINF:-1 tvg-id="Tooncast.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/TOONCAST.png",Tooncast
+http://187.102.208.209:8000/play/a0a9/index.m3u8
+#EXTINF:-1 tvg-id="LasEstrellas.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/LAS%20ESTRELLAS.png",Las Estrellas
+http://190.108.80.138:8000/play/a0jm/index.m3u8
+#EXTINF:-1 tvg-id="PASIONES.uy" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/PASIONES.png",Pasiones
+http://190.108.80.138:8000/play/a0bq/index.m3u8
+#EXTINF:-1 tvg-id="TelemundoInternacional.ar" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/TELEMUNDO.png",Telemundo
+http://pirostv.lat:8080/live/Nestrive/Polopolo321$/361623.ts
+#EXTINF:-1 tvg-id="TNTNovelas.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/TNT%20NOVELAS.png",TNT Novelas
+http://190.93.224.42/TNT-NOVELAS/index.m3u8
+#EXTINF:-1 tvg-id="TLNovelas.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/TLNOVELAS.png",Tlnovelas
+http://190.61.42.218:9000/play/a00k/index.m3u8
+#EXTINF:-1 tvg-id="EnlaceTBN.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/ENLACE.png",Enlace
+https://livecdnusa.enlace.plus/enlace/master.m3u8
+#EXTINF:-1 tvg-id="LaRed.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/LA%20RED.png",La Red
+http://38.7.197.119:4000/play/a01a
+#EXTINF:-1 tvg-id="NTV.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/NTV.png",NTV
+https://mdstrm.com/live-stream-playlist/5aaabe9e2c56420918184c6d.m3u8
+#EXTINF:-1 tvg-id="CNNChile.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/CNN%20CHILE.png",CNN Chile
+http://solutionspremium.net:80/channel/user2620/37428848293/866.ts
+#EXTINF:-1 tvg-id="CHVNoticias.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/CANAL%20CHV%20NOTICIAS.png",Canal CHV Noticias
+https://redirector.rudo.video/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/chvn/chvn.smil/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-id="T13Noticias.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/T13.png",T13
+https://redirector.rudo.video/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd/t13/t13.smil/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-id="24Horas.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/Canal%2024%20horas.png",Canal 24 horas
+https://mdstrm.com/live-stream-playlist/689ba606ecfe7915e1f8f741.m3u8?PlaylistM3UCL
