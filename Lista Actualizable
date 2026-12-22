@@ -10,9 +10,9 @@ http://209.14.98.47:8000/play/a0ve/index.m3u8?hls
 #EXTINF:-1 tvg-id="AMC.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/AMC.png",AMC
 http://190.108.80.138:8000/play/a07r/index.m3u8
 #EXTINF:-1 tvg-id="Cinecanal.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/CINECANAL.png",Cinecanal
-http://190.7.19.197:9000/play/a05y/index.m3u8
+http://190.61.42.218:9000/play/a06j/index.m3u8
 #EXTINF:-1 tvg-id="Cinemax.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/CINEMAX.png",Cinemax
-http://190.7.19.197:9000/play/a009/index.m3u8
+http://190.61.42.218:9000/play/a01q/index.m3u8
 #EXTINF:-1 tvg-id="Golden.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/GOLDEN.png",Golden
 http://190.108.80.138:8000/play/a0g9/index.m3u8
 #EXTINF:-1 tvg-id="GoldenEdge.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/GOLDEN%20EDGE.png",Golden Edge
@@ -66,7 +66,7 @@ http://45.188.229.33:8000/play/a1al/index.m3u8?hls
 #EXTINF:-1 tvg-id="UniversalCrime.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/UNIVERSAL%20CRIME.png",Universal Crime
 http://45.5.117.99:8000/play/a0i4/index.m3u8
 #EXTINF:-1 tvg-id="TNTSeries.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/TNT%20SERIES.png",TNT Series
-http://181.209.38.115:8000/play/a034/index.m3u8
+http://190.61.42.218:9000/play/a022/index.m3u8
 #EXTINF:-1 tvg-id="USANetwork.bo" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/USA.png",USA Network
 http://190.7.19.197:9000/play/a04a/index.m3u8
 #EXTINF:-1 tvg-id="DramasCoreanos.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/DRAMAS%20COREANOS.png",Dramas Coreanos
@@ -110,7 +110,7 @@ http://200.59.191.177:8000/play/a0pn/index.m3u8
 #EXTINF:-1 tvg-id="E_Entertainment.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/E%20ENTERTAINMENT.png",E! Entertainment
 http://solutionspremium.net:80/channel/user2620/37428848293/1008.ts
 #EXTINF:-1 tvg-id="DiscoveryHomeAndHealth.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/HOME%20AND%20HEALTH.png",Discovery Home & Health
-http://138.59.227.20:8000/play/a08f/index.m3u8?hls
+http://190.61.42.218:9000/play/a00u/index.m3u8
 #EXTINF:-1 tvg-id="HGTV.ar" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/HGTV.png",HGTV
 http://181.209.38.115:8000/play/a03g/index.m3u8
 #EXTINF:-1 tvg-id="ElGourmet.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/EL%20GOURMET.png",El Gourmet
