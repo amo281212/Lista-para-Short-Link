@@ -64,7 +64,7 @@ http://190.7.19.197:9000/play/a00b/index.m3u8
 #EXTINF:-1 tvg-id="AE.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/A%26E.png",A&E
 http://45.188.229.33:8000/play/a1al/index.m3u8?hls
 #EXTINF:-1 tvg-id="UniversalCrime.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/UNIVERSAL%20CRIME.png",Universal Crime
-http://45.5.117.99:8000/play/a0i4/index.m3u8
+http://solutionspremium.net:80/channel/user2620/37428848293/118288.ts
 #EXTINF:-1 tvg-id="TNTSeries.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/TNT%20SERIES.png",TNT Series
 http://190.61.42.218:9000/play/a022/index.m3u8
 #EXTINF:-1 tvg-id="USANetwork.bo" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/USA.png",USA Network
@@ -74,7 +74,7 @@ https://jmp2.uk/plu-6185a9a88b2ce30007de5128.m3u8
 #EXTINF:-1 tvg-id="DramasCoreanosTeen.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/DRAMAS%20COREANOS%20TEEN.png",Dramas Coreanos Teen
 https://jmp2.uk/plu-6661d5424b10960008599fa3.m3u8
 #EXTINF:-1 tvg-id="DIRECTVSports.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/DSPORTS.png",DSports
-http://200.50.155.180:8010/play/a0h0b/index.m3u8
+http://190.7.19.206:8098/play/a0qn/index.m3u8
 #EXTINF:-1 tvg-id="ESPN.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/ESPN.png",ESPN
 http://190.93.224.42/ESPN/index.m3u8
 #EXTINF:-1 tvg-id="ESPN2.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/ESPN2.png",ESPN 2
@@ -88,7 +88,7 @@ http://181.176.155.7:8090/play/a1e8/index.m3u8
 #EXTINF:-1 tvg-id="ESPN6.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/ESPN6.png",ESPN 6
 http://181.224.255.210:8001/play/a0eq/index.m3u8
 #EXTINF:-1 tvg-id="ESPN7.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/ESPN7.png",ESPN 7
-http://181.78.12.119:16123/play/ch20/index.m3u8
+http://191.97.49.82:8001/play/a00c/index.m3u8
 #EXTINF:-1 tvg-id="ESPNPremium.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/ESPN%20PREMIUM.png",ESPN Premium
 http://181.225.96.99:8000/play/a06q/index.m3u8?fbclid=IwdGRzaAVRskhjbGNrBVGyP2V4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfbpByfyuOd3vBdTmrZluCGMzajW8SQvwNDt7Ume7svP26r32CWACR2Wkx2HQ_aem_pJX8ZCA5OqRR45ch-lQgDg&sfnsn=scwspmo
 #EXTINF:-1 tvg-id="TNTSportsPremium.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/TNT%20SPORTS%20PREMIUM.png",TNT Sports Premium
@@ -150,7 +150,7 @@ http://stream8k.store:80/live/6C3K49BY62T726F/tcZCTRa2ES/30618.ts
 #EXTINF:-1 tvg-id="Nick.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/NICKELODEON.png",Nickelodeon
 http://190.108.80.138:8000/play/a08l/index.m3u8
 #EXTINF:-1 tvg-id="Tooncast.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/TOONCAST.png",Tooncast
-http://187.102.208.209:8000/play/a0a9/index.m3u8
+http://190.123.76.22:8002/play/a027/index.m3u8
 #EXTINF:-1 tvg-id="LasEstrellas.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/LAS%20ESTRELLAS.png",Las Estrellas
 http://190.108.80.138:8000/play/a0jm/index.m3u8
 #EXTINF:-1 tvg-id="PASIONES.uy" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/PASIONES.png",Pasiones
@@ -168,7 +168,7 @@ http://38.7.197.119:4000/play/a01a
 #EXTINF:-1 tvg-id="NTV.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/NTV.png",NTV
 https://mdstrm.com/live-stream-playlist/5aaabe9e2c56420918184c6d.m3u8
 #EXTINF:-1 tvg-id="CNNChile.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/CNN%20CHILE.png",CNN Chile
-http://solutionspremium.net:80/channel/user2620/37428848293/866.ts
+http://directo.ddns.me:2082/Edithherrera/5588446688/2368
 #EXTINF:-1 tvg-id="CHVNoticias.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/CANAL%20CHV%20NOTICIAS.png",Canal CHV Noticias
 https://redirector.rudo.video/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/chvn/chvn.smil/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="T13Noticias.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/T13.png",T13
