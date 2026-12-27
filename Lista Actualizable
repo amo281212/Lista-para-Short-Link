@@ -24,9 +24,9 @@ http://45.228.234.30:16000/play/a009/index.m3u8
 #EXTINF:-1 tvg-id="HBOFamily.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/HBO%20FAMILY.png",HBO Family
 http://181.119.177.253:8000/play/a010/index.m3u8
 #EXTINF:-1 tvg-id="HBOPop.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/HBO%20POP.png",HBO Pop
-http://191.97.14.162:8000/play/a017/index.m3u8
+http://190.61.42.218:9000/play/a01n/index.m3u8
 #EXTINF:-1 tvg-id="HBOXtreme.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/HBO%20XTREME.png",HBO Xtreme
-http://181.119.177.253:8000/play/a011/index.m3u8
+http://190.61.42.218:9000/play/a00x/index.m3u8
 #EXTINF:-1 tvg-id="HBO.Plus.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/HBO%2B.png",HBO+
 http://45.5.116.228:8000/play/a0l4
 #EXTINF:-1 tvg-id="StudioUniversal.ar" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/STUDIO%20UNIVERSAL.png",Studio Universal
