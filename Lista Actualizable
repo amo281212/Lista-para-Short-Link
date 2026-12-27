@@ -56,9 +56,9 @@ http://38.199.5.160:8000/play/a07y/index.m3u8
 #EXTINF:-1 tvg-id="WarnerChannel.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/WARNER.png",Warner Channel
 http://190.7.19.197:9000/play/a01h/index.m3u8
 #EXTINF:-1 tvg-id="StarChannel.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/STAR%20CHANNEL.png",STAR Channel
-http://190.7.19.197:9000/play/a00b/index.m3u8
+http://190.7.19.197:9000/play/a05w/index.m3u8
 #EXTINF:-1 tvg-id="UniversalTV.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/UNIVERSAL.png",Universal TV
-http://181.224.255.210:8001/play/a0lp/index.m3u8
+http://190.7.19.197:9000/play/a03u/index.m3u8
 #EXTINF:-1 tvg-id="AXN.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/AXN.png",AXN
 http://190.7.19.197:9000/play/a00b/index.m3u8
 #EXTINF:-1 tvg-id="AE.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/A%26E.png",A&E
