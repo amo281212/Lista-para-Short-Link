@@ -78,7 +78,7 @@ http://190.7.19.206:8098/play/a0qn/index.m3u8
 #EXTINF:-1 tvg-id="ESPN.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/ESPN.png",ESPN
 http://190.93.224.42/ESPN/index.m3u8
 #EXTINF:-1 tvg-id="ESPN2.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/ESPN2.png",ESPN 2
-http://45.188.229.33:8000/play/a1ab/index.m3u8?hls
+http://190.7.19.206:8098/play/a0oy/index.m3u8
 #EXTINF:-1 tvg-id="ESPN3.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/ESPN3.png",ESPN 3
 http://190.93.224.42/ESPN-3/index.m3u8
 #EXTINF:-1 tvg-id="ESPN4.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/ESPN4.png",ESPN 4
