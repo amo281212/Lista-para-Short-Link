@@ -12,7 +12,7 @@ http://190.108.80.138:8000/play/a07r/index.m3u8
 #EXTINF:-1 tvg-id="Cinecanal.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/CINECANAL.png",Cinecanal
 http://190.61.42.218:9000/play/a06j/index.m3u8
 #EXTINF:-1 tvg-id="Cinemax.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/CINEMAX.png",Cinemax
-http://190.61.42.218:9000/play/a01q/index.m3u8
+http://solutionspremium.net:80/channel/user2620/37428848293/86782.ts
 #EXTINF:-1 tvg-id="Golden.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/GOLDEN.png",Golden
 http://190.108.80.138:8000/play/a0g9/index.m3u8
 #EXTINF:-1 tvg-id="GoldenEdge.cl" tvg-logo="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/GOLDEN%20EDGE.png",Golden Edge
